@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "cooking=false": { "model": "pastorallife:block/cooking_pot" },
+    "cooking=true": { "model": "pastorallife:block/cooking_pot" }
+  }
+}

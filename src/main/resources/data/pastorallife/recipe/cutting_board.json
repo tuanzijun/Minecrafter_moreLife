@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP"
+  ],
+  "key": {
+    "P": "minecraft:oak_planks"
+  },
+  "result": {
+    "id": "pastorallife:cutting_board",
+    "count": 1
+  }
+}

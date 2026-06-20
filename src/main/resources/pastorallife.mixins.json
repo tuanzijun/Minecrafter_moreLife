@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.pastorallife.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"PastoralMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

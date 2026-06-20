@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "pastorallife:corn",
+  "result": {
+    "id": "pastorallife:grilled_corn",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

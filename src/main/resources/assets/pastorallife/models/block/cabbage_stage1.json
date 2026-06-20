@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "pastorallife:block/cabbage_stage1"
+  }
+}

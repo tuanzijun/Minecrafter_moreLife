@@ -1,0 +1,41 @@
+{
+  "itemGroup.pastorallife.crops": "Pastoral Life - Crops",
+  "itemGroup.pastorallife.food": "Pastoral Life - Food",
+
+  "block.pastorallife.cabbage_crop": "Cabbage",
+  "block.pastorallife.tomato_crop": "Tomato Plant",
+  "block.pastorallife.corn_crop": "Corn",
+  "block.pastorallife.lettuce_crop": "Lettuce",
+  "block.pastorallife.daikon_crop": "Daikon Radish",
+  "block.pastorallife.chinese_chives_crop": "Chinese Chives",
+  "block.pastorallife.cutting_board": "Cutting Board",
+  "block.pastorallife.cooking_pot": "Cooking Pot",
+
+  "item.pastorallife.cabbage_seeds": "Cabbage Seeds",
+  "item.pastorallife.tomato_seeds": "Tomato Seeds",
+  "item.pastorallife.corn_seeds": "Corn Seeds",
+  "item.pastorallife.lettuce_seeds": "Lettuce Seeds",
+  "item.pastorallife.daikon_seeds": "Daikon Seeds",
+  "item.pastorallife.chinese_chives_seeds": "Chinese Chives Seeds",
+
+  "item.pastorallife.cabbage": "Cabbage",
+  "item.pastorallife.tomato": "Tomato",
+  "item.pastorallife.corn": "Corn",
+  "item.pastorallife.lettuce": "Lettuce",
+  "item.pastorallife.daikon": "Daikon Radish",
+  "item.pastorallife.chinese_chives": "Chinese Chives",
+
+  "item.pastorallife.shredded_cabbage": "Shredded Cabbage",
+  "item.pastorallife.diced_tomato": "Diced Tomato",
+  "item.pastorallife.corn_kernels": "Corn Kernels",
+  "item.pastorallife.shredded_lettuce": "Shredded Lettuce",
+  "item.pastorallife.daikon_strips": "Daikon Strips",
+  "item.pastorallife.chopped_chives": "Chopped Chives",
+
+  "item.pastorallife.grilled_corn": "Grilled Corn",
+  "item.pastorallife.vegetable_salad": "Vegetable Salad",
+  "item.pastorallife.pickled_daikon": "Pickled Daikon",
+  "item.pastorallife.chive_eggs": "Chive Scrambled Eggs",
+  "item.pastorallife.popcorn": "Popcorn",
+  "item.pastorallife.kitchen_knife": "Kitchen Knife"
+}

@@ -32,6 +32,11 @@ bin/
 
 run/
 
+# node
+
+node_modules/
+nul
+
 # java
 
 hs_err_*.log

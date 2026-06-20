@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": "pastorallife:corn",
+  "result": {
+    "id": "pastorallife:grilled_corn"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

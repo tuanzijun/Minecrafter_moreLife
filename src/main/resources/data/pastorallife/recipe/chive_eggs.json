@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "pastorallife:chinese_chives",
+    "minecraft:egg"
+  ],
+  "result": {
+    "id": "pastorallife:chive_eggs",
+    "count": 1
+  }
+}

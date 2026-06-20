@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.pastorallife.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"PastoralClientMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

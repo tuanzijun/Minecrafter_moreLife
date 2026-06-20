@@ -1,0 +1,93 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "side": "pastorallife:block/cooking_pot_side",
+    "top": "pastorallife:block/cooking_pot_top",
+    "bottom": "pastorallife:block/cooking_pot_bottom",
+    "inner": "pastorallife:block/cooking_pot_inner",
+    "particle": "pastorallife:block/cooking_pot_side"
+  },
+  "elements": [
+    {
+      "__comment": "锅底",
+      "from": [2, 0, 2],
+      "to": [14, 2, 14],
+      "faces": {
+        "up":    { "texture": "#inner", "cullface": "up" },
+        "down":  { "texture": "#bottom", "cullface": "down" },
+        "north": { "texture": "#side", "uv": [2, 12, 14, 14] },
+        "south": { "texture": "#side", "uv": [2, 12, 14, 14] },
+        "east":  { "texture": "#side", "uv": [2, 12, 14, 14] },
+        "west":  { "texture": "#side", "uv": [2, 12, 14, 14] }
+      }
+    },
+    {
+      "__comment": "北墙",
+      "from": [2, 2, 2],
+      "to": [14, 10, 4],
+      "faces": {
+        "up":    { "texture": "#top", "uv": [2, 2, 14, 4] },
+        "north": { "texture": "#side", "uv": [2, 4, 14, 12] },
+        "south": { "texture": "#inner", "uv": [2, 4, 14, 12] },
+        "east":  { "texture": "#side", "uv": [0, 4, 2, 12] },
+        "west":  { "texture": "#side", "uv": [14, 4, 16, 12] }
+      }
+    },
+    {
+      "__comment": "南墙",
+      "from": [2, 2, 12],
+      "to": [14, 10, 14],
+      "faces": {
+        "up":    { "texture": "#top", "uv": [2, 12, 14, 14] },
+        "north": { "texture": "#inner", "uv": [2, 4, 14, 12] },
+        "south": { "texture": "#side", "uv": [2, 4, 14, 12] },
+        "east":  { "texture": "#side", "uv": [0, 4, 2, 12] },
+        "west":  { "texture": "#side", "uv": [14, 4, 16, 12] }
+      }
+    },
+    {
+      "__comment": "西墙",
+      "from": [2, 2, 4],
+      "to": [4, 10, 12],
+      "faces": {
+        "up":    { "texture": "#top", "uv": [2, 4, 4, 12] },
+        "west":  { "texture": "#side", "uv": [4, 4, 12, 12] },
+        "east":  { "texture": "#inner", "uv": [4, 4, 12, 12] }
+      }
+    },
+    {
+      "__comment": "东墙",
+      "from": [12, 2, 4],
+      "to": [14, 10, 12],
+      "faces": {
+        "up":    { "texture": "#top", "uv": [12, 4, 14, 12] },
+        "east":  { "texture": "#side", "uv": [4, 4, 12, 12] },
+        "west":  { "texture": "#inner", "uv": [4, 4, 12, 12] }
+      }
+    },
+    {
+      "__comment": "左把手",
+      "from": [0, 5, 6],
+      "to": [2, 7, 10],
+      "faces": {
+        "up":    { "texture": "#side", "uv": [0, 6, 2, 10] },
+        "down":  { "texture": "#side", "uv": [0, 6, 2, 10] },
+        "north": { "texture": "#side", "uv": [0, 7, 2, 9] },
+        "south": { "texture": "#side", "uv": [0, 7, 2, 9] },
+        "west":  { "texture": "#side", "uv": [6, 7, 10, 9] }
+      }
+    },
+    {
+      "__comment": "右把手",
+      "from": [14, 5, 6],
+      "to": [16, 7, 10],
+      "faces": {
+        "up":    { "texture": "#side", "uv": [14, 6, 16, 10] },
+        "down":  { "texture": "#side", "uv": [14, 6, 16, 10] },
+        "north": { "texture": "#side", "uv": [14, 7, 16, 9] },
+        "south": { "texture": "#side", "uv": [14, 7, 16, 9] },
+        "east":  { "texture": "#side", "uv": [6, 7, 10, 9] }
+      }
+    }
+  ]
+}

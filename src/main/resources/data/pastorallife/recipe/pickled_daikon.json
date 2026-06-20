@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "pastorallife:daikon",
+    "pastorallife:daikon"
+  ],
+  "result": {
+    "id": "pastorallife:pickled_daikon",
+    "count": 1
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "itemGroup.pastorallife.crops": "田园生活 - 种子与作物",
+  "itemGroup.pastorallife.food": "田园生活 - 料理与饮品",
+
+  "block.pastorallife.cabbage_crop": "白菜",
+  "block.pastorallife.tomato_crop": "番茄苗",
+  "block.pastorallife.corn_crop": "玉米",
+  "block.pastorallife.lettuce_crop": "生菜",
+  "block.pastorallife.daikon_crop": "萝卜",
+  "block.pastorallife.chinese_chives_crop": "韭菜",
+  "block.pastorallife.cutting_board": "砧板",
+  "block.pastorallife.cooking_pot": "烹饪锅",
+
+  "item.pastorallife.cabbage_seeds": "白菜种子",
+  "item.pastorallife.tomato_seeds": "番茄种子",
+  "item.pastorallife.corn_seeds": "玉米种子",
+  "item.pastorallife.lettuce_seeds": "生菜种子",
+  "item.pastorallife.daikon_seeds": "萝卜种子",
+  "item.pastorallife.chinese_chives_seeds": "韭菜种子",
+
+  "item.pastorallife.cabbage": "白菜",
+  "item.pastorallife.tomato": "番茄",
+  "item.pastorallife.corn": "玉米",
+  "item.pastorallife.lettuce": "生菜",
+  "item.pastorallife.daikon": "萝卜",
+  "item.pastorallife.chinese_chives": "韭菜",
+
+  "item.pastorallife.shredded_cabbage": "切丝白菜",
+  "item.pastorallife.diced_tomato": "番茄丁",
+  "item.pastorallife.corn_kernels": "玉米粒",
+  "item.pastorallife.shredded_lettuce": "碎生菜",
+  "item.pastorallife.daikon_strips": "萝卜丝",
+  "item.pastorallife.chopped_chives": "韭菜碎",
+
+  "item.pastorallife.grilled_corn": "烤玉米",
+  "item.pastorallife.vegetable_salad": "蔬菜沙拉",
+  "item.pastorallife.pickled_daikon": "凉拌萝卜",
+  "item.pastorallife.chive_eggs": "韭菜炒蛋",
+  "item.pastorallife.popcorn": "爆米花",
+  "item.pastorallife.kitchen_knife": "菜刀"
+}

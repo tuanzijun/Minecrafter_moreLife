@@ -1,41 +1,44 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "pastorallife",
 	"version": "${version}",
-	"name": "Example mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+
+	"name": "田园生活 Pastoral Life",
+	"description": "在Minecraft中享受田园生活！种植作物、烹饪美食、酿造饮品、收集图鉴，用食材打造独特的武器装备。",
 	"authors": [
-		"Me!"
+		"Developer"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "",
+		"sources": ""
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
+
+	"license": "MIT",
+	"icon": "assets/pastorallife/icon.png",
+
 	"environment": "*",
+
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.pastorallife.PastoralLife"
 		],
 		"client": [
-			"com.example.ExampleModClient"
+			"com.pastorallife.PastoralLifeClient"
 		]
 	},
+
 	"mixins": [
-		"modid.mixins.json",
+		"pastorallife.mixins.json",
 		{
-			"config": "modid.client.mixins.json",
+			"config": "pastorallife.client.mixins.json",
 			"environment": "client"
 		}
 	],
+
 	"depends": {
 		"fabricloader": ">=0.18.2",
 		"minecraft": "~1.21.11",
 		"java": ">=21",
 		"fabric-api": "*"
-	},
-	"suggests": {
-		"another-mod": "*"
 	}
 }

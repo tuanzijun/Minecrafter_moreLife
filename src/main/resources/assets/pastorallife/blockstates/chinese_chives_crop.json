@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "age=0": { "model": "pastorallife:block/chinese_chives_stage0" },
+    "age=1": { "model": "pastorallife:block/chinese_chives_stage1" },
+    "age=2": { "model": "pastorallife:block/chinese_chives_stage2" },
+    "age=3": { "model": "pastorallife:block/chinese_chives_stage3" }
+  }
+}
